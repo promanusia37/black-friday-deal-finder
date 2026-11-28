@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayProof — Black Friday deals, checked</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals, each price-checked at its store on 28 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Black Friday 2026 · Cyber Monday 30 Nov</p>
+    <h1>Friday<em>Proof</em> — is it really a deal?</h1>
+    <p class="lede">Every price on this board was read at its store on 28 November 2026. Each deal carries its sale price, its usual price, the time it was checked, and a verdict: new low, strong, good, fair — or weak.</p>
+    <ul class="stats">
+      <li><b>36</b> deals checked</li>
+      <li><b>7</b> new lows</li>
+      <li><b>−42%</b> average discount</li>
+      <li><b>$9,283</b> total savings listed</li>
+    </ul>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <input type="search" id="f-search" placeholder="Search a product, store or category…" aria-label="Search deals">
+    <label>Category <select id="f-category" aria-label="Filter by category"></select></label>
+    <label>Store <select id="f-store" aria-label="Filter by store"></select></label>
+    <label>Min. discount <select id="f-minpct" aria-label="Minimum discount">
+      <option value="0">Any</option>
+      <option value="20">20%+</option>
+      <option value="30">30%+</option>
+      <option value="40">40%+</option>
+      <option value="50">50%+</option>
+    </select></label>
+    <label>Verdict <select id="f-verdict" aria-label="Filter by verdict"></select></label>
+    <label>Sort <select id="f-sort" aria-label="Sort deals">
+      <option value="pct">Biggest discount</option>
+      <option value="saved">Most money saved</option>
+      <option value="priceAsc">Price: low to high</option>
+      <option value="priceDesc">Price: high to low</option>
+      <option value="name">Name A–Z</option>
+    </select></label>
+    <button id="f-clear" type="button">Clear filters</button>
+  </div>
+</div>
+
+<main>
+  <p id="count" aria-live="polite"></p>
+  <div id="view"></div>
+</main>
+
+<div class="how">
+  <section>
+    <h2>How a deal gets on this board</h2>
+    <p>An agent read the price at the store, or in a deals roundup that names the store, on 28 Nov 2026. No price is guessed, and no deal is listed without a store link.</p>
+  </section>
+  <section>
+    <h2>How the verdict works</h2>
+    <p><b>New low</b> — the lowest price on record. <b>Strong</b> — half price or better. <b>Good</b> — a third or more off. <b>Fair</b> — a real cut, not the deepest. <b>Weak</b> — a small cut; buy it only if you wanted it anyway.</p>
+  </section>
+  <section>
+    <h2>Watch out for inflated “was” prices</h2>
+    <p>Some stores show a comparable value the item never sold at. Judge a deal by its sale price and by the verdict, not by the size of the crossed-out number.</p>
+  </section>
+</div>
+
+<footer>
+  FridayProof — prices checked 28 Nov 2026, 08:45 WIB. Prices move during Black Friday week; the store's page is the final word. Not affiliated with any store named here.
+</footer>
+</body>
+</html>
